@@ -1,0 +1,107 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "json-server",
+      "author": "typicode"
+    },
+    {
+      "todo": "dwsd",
+      "id": 2
+    },
+    {
+      "todo": "dwsd",
+      "id": 3
+    },
+    {
+      "todo": "casasadad",
+      "id": 4
+    },
+    {
+      "todo": "heloooo vs how are you",
+      "id": 5
+    },
+    {
+      "todo": "",
+      "id": 6
+    },
+    {
+      "todo": "",
+      "id": 7
+    },
+    {
+      "todo": "",
+      "id": 8
+    },
+    {
+      "todo": "",
+      "id": 9
+    },
+    {
+      "todo": "",
+      "id": 10
+    },
+    {
+      "todo": "",
+      "id": 11
+    },
+    {
+      "todo": "",
+      "id": 12
+    },
+    {
+      "todo": "",
+      "id": 13
+    },
+    {
+      "todo": "",
+      "id": 14
+    },
+    {
+      "todo": "",
+      "id": 15
+    },
+    {
+      "todo": "",
+      "id": 16
+    },
+    {
+      "todo": "",
+      "id": 17
+    },
+    {
+      "todo": "",
+      "id": 18
+    },
+    {
+      "todo": ",bjgvh",
+      "id": 19
+    },
+    {
+      "todo": "yysresuyyr",
+      "id": 20
+    },
+    {
+      "todo": "vasanth",
+      "id": 21
+    },
+    {
+      "todo": "hfdhf",
+      "id": 22
+    },
+    {
+      "todo": "vs",
+      "id": 23
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}

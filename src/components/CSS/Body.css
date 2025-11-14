@@ -1,0 +1,103 @@
+/* Styles for Body.js */
+:root{
+  --primary: #6a068c;
+  --primary-dark: #58055f;
+  --muted: #666;
+  --bg: #fafafa;
+}
+
+.body-container{
+  padding: 20px;
+  font-family: 'Arial', sans-serif;
+  max-width: 900px;
+  margin: 0 auto;
+  color: #333;
+}
+
+.page-title{
+  margin: 0 0 16px 0;
+  text-align: left;
+  color: var(--primary);
+  font-size: 1.75rem;
+}
+
+.event-form{
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.event-input,
+.date-input{
+  padding: 8px 10px;
+  border: 1px solid #dcdcdc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: box-shadow .12s ease;
+}
+
+.event-input:focus,
+.date-input:focus{
+  box-shadow: 0 0 0 3px rgba(106,6,140,0.08);
+  border-color: var(--primary);
+}
+
+.add-btn{
+  padding: 8px 16px;
+  cursor: pointer;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  transition: background .15s ease, transform .06s ease;
+}
+
+.add-btn:hover{ background: var(--primary-dark); transform: translateY(-1px); }
+.add-btn:active{ transform: translateY(0); }
+
+.events-section{ margin-top: 8px; }
+.events-section h2{ margin: 0 0 10px 0; font-size: 1.1rem; color: #333; }
+
+.event-list{ list-style: none; padding: 0; margin: 0; }
+
+.event-item{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: var(--bg);
+  border: 1px solid #eee;
+  margin-bottom: 10px;
+}
+
+.event-info{ display: flex; gap: 12px; align-items: center; flex: 1; min-width: 0; }
+
+.event-name{ font-weight: 600; color: #222; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.event-date{ color: var(--muted); font-size: 0.95rem; }
+
+.delete-btn{
+  margin-left: 10px;
+  cursor: pointer;
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background .12s ease;
+}
+
+.delete-btn:hover{ background: #c0392b; }
+
+.empty-note{ color: #666; font-style: italic; }
+
+@media (max-width: 600px){
+  .event-form{ flex-direction: column; align-items: stretch; }
+  .add-btn{ width: 100%; }
+  .event-item{ flex-direction: column; align-items: flex-start; }
+  .delete-btn{ align-self: flex-end; margin-top: 8px; }
+}

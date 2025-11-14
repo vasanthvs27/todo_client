@@ -1,0 +1,28 @@
+
+.footer{
+  text-align : center;
+  padding :20px;
+  background-color: #6a068c;
+}
+
+.footer-main{
+  margin: 0;
+  color : #ffffff;
+  font-weight: 500;
+}
+
+.footer .sub{
+  margin-top: 6px;
+  font-size: 14px;
+  color: #dddddd;
+}
+.footer .sub a{
+  color: #ffffff;
+  text-decoration: none;
+}
+.footer .sub a:hover{
+  text-decoration: underline;
+}
+.footer .social-icons{
+  margin-top: 10px;
+}
